@@ -117,7 +117,7 @@ Then answer one question at a time. Talking it through in voice mode works well.
 
 ## Want help?
 
-If you're losing hours every week to work you can't hand off, I'd like to help. [Book a free 45-minute call](https://weblytica.com/youtube-calendly/) and we'll look at it together.
+If you're losing hours every week to work you can't hand off, I'd like to help. [Book a free 45-minute call](https://stopbuyingaisolutions.com/sop) and we'll look at it together.
 
 Watch the walkthrough video: [VIDEO LINK]
 
